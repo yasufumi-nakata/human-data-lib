@@ -1,6 +1,6 @@
 # 分野・解析スケール別索引
 
-2026-11-20 時点、1370 件。複数タグの項目は複数箇所に現れます。
+2026-11-30 時点、1371 件。複数タグの項目は複数箇所に現れます。
 
 各リンクは全件カタログの該当行に移動します。収録は推奨・性能保証・医療用途の承認を意味しません。
 
@@ -13,9 +13,9 @@
 - [cellular](#scales-cellular) (306)
 - [clinical](#scales-clinical) (408)
 - [environmental](#scales-environmental) (75)
-- [infrastructure](#scales-infrastructure) (503)
+- [infrastructure](#scales-infrastructure) (504)
 - [molecular](#scales-molecular) (574)
-- [organ-system](#scales-organ-system) (230)
+- [organ-system](#scales-organ-system) (231)
 - [population](#scales-population) (419)
 - [tissue](#scales-tissue) (124)
 - [whole-person](#scales-whole-person) (191)
@@ -929,7 +929,7 @@
 - [xESMF](../catalog.md#xesmf)
 
 <a id="scales-infrastructure"></a>
-### infrastructure (503)
+### infrastructure (504)
 
 - [3D Slicer](../catalog.md#slicer)
 - [AequilibraE](../catalog.md#aequilibrae)
@@ -1040,6 +1040,7 @@
 - [dMRIPrep](../catalog.md#dmriprep)
 - [Dockstore](../catalog.md#dockstore)
 - [EDAM Ontology](../catalog.md#edam-ontology)
+- [EEG2BIDS Wizard](../catalog.md#eeg2bids)
 - [EEGDash](../catalog.md#eegdash)
 - [EEGPrep](../catalog.md#eegprep)
 - [ehrapy](../catalog.md#ehrapy)
@@ -2014,7 +2015,7 @@
 - [XVector](../catalog.md#xvector)
 
 <a id="scales-organ-system"></a>
-### organ-system (230)
+### organ-system (231)
 
 - [3D Slicer](../catalog.md#slicer)
 - [AFNI](../catalog.md#afni)
@@ -2069,6 +2070,7 @@
 - [DIPY](../catalog.md#dipy)
 - [dMRIPrep](../catalog.md#dmriprep)
 - [edfio](../catalog.md#edfio)
+- [EEG2BIDS Wizard](../catalog.md#eeg2bids)
 - [EEGDash](../catalog.md#eegdash)
 - [EEGLAB](../catalog.md#eeglab)
 - [eeglabio](../catalog.md#eeglabio)
@@ -3058,7 +3060,7 @@
 - [data-model](#domains-data-model) (42)
 - [data-quality](#domains-data-quality) (3)
 - [data-sharing](#domains-data-sharing) (2)
-- [data-standard](#domains-data-standard) (87)
+- [data-standard](#domains-data-standard) (88)
 - [database](#domains-database) (1)
 - [de-identification](#domains-de-identification) (1)
 - [differential-privacy](#domains-differential-privacy) (2)
@@ -3127,7 +3129,7 @@
 - [network-analysis](#domains-network-analysis) (3)
 - [network-medicine](#domains-network-medicine) (1)
 - [neuroimaging](#domains-neuroimaging) (87)
-- [neurophysiology](#domains-neurophysiology) (72)
+- [neurophysiology](#domains-neurophysiology) (73)
 - [observational-health](#domains-observational-health) (43)
 - [openEHR](#domains-openehr) (2)
 - [pangenome](#domains-pangenome) (2)
@@ -4266,7 +4268,7 @@
 - [OpenNeuro miniqc](../catalog.md#openneuro-miniqc)
 
 <a id="domains-data-standard"></a>
-### data-standard (87)
+### data-standard (88)
 
 - [AIRR Community Data Standards](../catalog.md#airr-standards)
 - [AnnotationHub](../catalog.md#annotationhub)
@@ -4291,6 +4293,7 @@
 - [DATS JSON schemas](../catalog.md#dats)
 - [Dcm2Bids](../catalog.md#dcm2bids)
 - [EDAM Ontology](../catalog.md#edam-ontology)
+- [EEG2BIDS Wizard](../catalog.md#eeg2bids)
 - [eye2bids](../catalog.md#eye2bids)
 - [FHIR SUSHI](../catalog.md#fhir-sushi)
 - [FHIRPath](../catalog.md#fhirpath)
@@ -5721,7 +5724,7 @@
 - [XNAT](../catalog.md#xnat)
 
 <a id="domains-neurophysiology"></a>
-### neurophysiology (72)
+### neurophysiology (73)
 
 - [AntroPy](../catalog.md#antropy)
 - [ASRpy](../catalog.md#asrpy)
@@ -5735,6 +5738,7 @@
 - [Brainstorm](../catalog.md#brainstorm)
 - [bycycle](../catalog.md#bycycle)
 - [edfio](../catalog.md#edfio)
+- [EEG2BIDS Wizard](../catalog.md#eeg2bids)
 - [EEGDash](../catalog.md#eegdash)
 - [EEGLAB](../catalog.md#eeglab)
 - [eeglabio](../catalog.md#eeglabio)

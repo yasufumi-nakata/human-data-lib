@@ -1,6 +1,6 @@
 {
   "schema_version": "0.1.0",
-  "generated_at": "2026-11-20",
+  "generated_at": "2026-11-30",
   "scope_note": "人間由来バイオデータ解析で参照頻度の高い、公式の公開リポジトリを確認できる OSS / 公開ソースのライブラリ、ツール、標準、ワークフロー、エコシステムの継続更新カタログです。非公開実装や公式公開リポジトリを確認できない項目は対象外とし、molecular から environmental までの尺度、分野、データ種別、処理段階で継続的に拡張できる機械可読な入口として管理します。",
   "entries": [
     {
@@ -44653,6 +44653,38 @@
       "license": "BSD-3-Clause",
       "summary_ja": "MNE-Python の Raw・Epochs などを EEGLAB の .set ファイルへ書き出す Python ライブラリです。",
       "notes": "2026-11-20に公式READMEとBSD-3-Clause LICENSEを確認。MATLAB v7.3 (HDF5) 出力には h5py が追加で必要。実行互換性・性能は未検証。"
+    },
+    {
+      "id": "eeg2bids",
+      "name": "EEG2BIDS Wizard",
+      "artifact_type": "tool",
+      "domains": [
+        "neurophysiology",
+        "data-standard"
+      ],
+      "modalities": [
+        "EEG",
+        "iEEG",
+        "BIDS"
+      ],
+      "tasks": [
+        "format-conversion",
+        "metadata"
+      ],
+      "ecosystems": [
+        "Python",
+        "MNE",
+        "desktop"
+      ],
+      "scales": [
+        "organ-system",
+        "infrastructure"
+      ],
+      "official_url": "https://github.com/aces/EEG2BIDS/blob/main/docs/user-guide.md",
+      "repo_url": "https://github.com/aces/EEG2BIDS",
+      "license": "MIT",
+      "summary_ja": "連続記録した脳波・頭蓋内脳波を読み込み、イベントやチャンネルの情報を付けて BIDS 形式に整理するデスクトップツールです。",
+      "notes": "開発元が入力を確認した形式は EDF と連続記録の EEGLAB SET です。EEG メタデータの原著は Pernet et al. (2019), DOI 10.1038/s41597-019-0104-8 です。MIT はツール本体に適用され、元データの利用条件は配布元で確認します。"
     }
   ]
 }

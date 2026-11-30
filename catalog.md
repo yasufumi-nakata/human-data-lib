@@ -2,8 +2,8 @@
 
 このページは `libraries.json` から生成した、人間由来バイオデータ解析カタログの全件表示です。JSON を直接読まなくても、公開ページ上で全項目を確認できます。
 
-- 項目数: 1370
-- カタログ生成日: 2026-11-20
+- 項目数: 1371
+- カタログ生成日: 2026-11-30
 - スキーマ: 0.1.0
 - [分野・解析スケール別索引](docs/catalog-index.md)
 - [出典確認・保留候補・品質点検](docs/catalog-review-2026-11-09.md)
@@ -15,13 +15,13 @@
 | `molecular` | 574 |
 | `cellular` | 306 |
 | `tissue` | 124 |
-| `organ-system` | 230 |
+| `organ-system` | 231 |
 | `whole-person` | 191 |
 | `behavioral` | 103 |
 | `clinical` | 408 |
 | `population` | 419 |
 | `environmental` | 75 |
-| `infrastructure` | 503 |
+| `infrastructure` | 504 |
 
 ## 全項目
 
@@ -1397,6 +1397,7 @@
 | <a id="xportr"></a>`xportr` | [xportr](https://github.com/atorus-research/xportr/blob/main/README.md) | `library` | `clinical`<br>`population` | `clinical-data`<br>`clinical-research`<br>`statistics` | `SDTM`<br>`ADaM` | `format-conversion`<br>`validation` | `R` | [公式](https://github.com/atorus-research/xportr/blob/main/README.md) | [repo](https://github.com/atorus-research/xportr) | MIT |  | CDISC SDTM・ADaM データの型や属性を整え、SAS XPT ファイルを書き出す R パッケージです。 |
 | <a id="asrpy"></a>`asrpy` | [ASRpy](https://digyt.github.io/asrpy/) | `library` | `organ-system` | `neurophysiology`<br>`quality-control` | `EEG` | `artifact-removal`<br>`preprocessing` | `Python`<br>`MNE` | [公式](https://digyt.github.io/asrpy/) | [repo](https://github.com/DiGyt/asrpy) | BSD-3-Clause | 2026-11-13に公式READMEとLICENSEを確認。作者が現在は積極的に保守していないと明記。標準ASRを実装するが、改良Riemannian ASRは未実装。実行互換性・性能は未検証。 | EEG の一過性・大振幅アーティファクトを Artifact Subspace Reconstruction（ASR）で低減する Python/MNE 向けライブラリです。 |
 | <a id="eeglabio"></a>`eeglabio` | [eeglabio](https://eeglabio.readthedocs.io/en/latest/) | `library` | `organ-system` | `neurophysiology` | `EEG` | `format-conversion`<br>`export` | `Python`<br>`MNE` | [公式](https://eeglabio.readthedocs.io/en/latest/) | [repo](https://github.com/jackz314/eeglabio) | BSD-3-Clause | 2026-11-20に公式READMEとBSD-3-Clause LICENSEを確認。MATLAB v7.3 (HDF5) 出力には h5py が追加で必要。実行互換性・性能は未検証。 | MNE-Python の Raw・Epochs などを EEGLAB の .set ファイルへ書き出す Python ライブラリです。 |
+| <a id="eeg2bids"></a>`eeg2bids` | [EEG2BIDS Wizard](https://github.com/aces/EEG2BIDS/blob/main/docs/user-guide.md) | `tool` | `organ-system`<br>`infrastructure` | `neurophysiology`<br>`data-standard` | `EEG`<br>`iEEG`<br>`BIDS` | `format-conversion`<br>`metadata` | `Python`<br>`MNE`<br>`desktop` | [公式](https://github.com/aces/EEG2BIDS/blob/main/docs/user-guide.md) | [repo](https://github.com/aces/EEG2BIDS) | MIT | 開発元が入力を確認した形式は EDF と連続記録の EEGLAB SET です。EEG メタデータの原著は Pernet et al. (2019), DOI 10.1038/s41597-019-0104-8 です。MIT はツール本体に適用され、元データの利用条件は配布元で確認します。 | 連続記録した脳波・頭蓋内脳波を読み込み、イベントやチャンネルの情報を付けて BIDS 形式に整理するデスクトップツールです。 |
 
 ## 更新方法
 
