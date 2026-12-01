@@ -190,7 +190,7 @@
       ],
       "official_url": "https://bedtools.readthedocs.io/",
       "repo_url": "https://github.com/arq5x/bedtools2",
-      "license": "GPL-2.0",
+      "license": "MIT",
       "maturity": "widely-used",
       "summary_ja": "ゲノム区間の重なり、近傍、集計などを行う区間演算ツール群です。"
     },
@@ -664,7 +664,7 @@
       ],
       "official_url": "https://satijalab.org/seurat/",
       "repo_url": "https://github.com/satijalab/seurat",
-      "license": "GPL-3.0",
+      "license": "MIT + file LICENSE",
       "maturity": "widely-used",
       "summary_ja": "single-cell と spatial transcriptomics の統合解析で広く使われる R パッケージです。"
     },
@@ -824,7 +824,7 @@
       ],
       "official_url": "https://www.celltypist.org/",
       "repo_url": "https://github.com/Teichlab/celltypist",
-      "license": "GPL-3.0",
+      "license": "MIT",
       "maturity": "active",
       "summary_ja": "事前学習済みモデルを使って single-cell データの細胞型注釈を行うツールです。"
     },
@@ -887,7 +887,7 @@
       ],
       "official_url": "https://decoupler-py.readthedocs.io/",
       "repo_url": "https://github.com/scverse/decoupler",
-      "license": "GPL-3.0",
+      "license": "BSD-3-Clause",
       "maturity": "active",
       "summary_ja": "発現データからパスウェイや転写因子活性を推定する統計メソッド群を提供します。"
     },
@@ -1444,7 +1444,7 @@
       ],
       "official_url": "https://www.metaboanalyst.ca/docs/RTutorial.xhtml",
       "repo_url": "https://github.com/xia-lab/MetaboAnalystR",
-      "license": "GPL-2.0/GPL-3.0",
+      "license": "MIT",
       "maturity": "widely-used",
       "summary_ja": "MetaboAnalyst の統計解析、正規化、パスウェイ解析機能を R から利用できます。"
     },
@@ -3205,7 +3205,8 @@
       "official_url": "https://cole-trapnell-lab.github.io/monocle3/",
       "repo_url": "https://github.com/cole-trapnell-lab/monocle3",
       "maturity": "active",
-      "summary_ja": "single-cell データから細胞分化軌道や擬似時間を推定する R パッケージです。"
+      "summary_ja": "single-cell データから細胞分化軌道や擬似時間を推定する R パッケージです。",
+      "license": "MIT + file LICENSE"
     },
     {
       "id": "elephant",
@@ -3662,7 +3663,8 @@
       "official_url": "https://github.com/statice/anonymeter",
       "repo_url": "https://github.com/statice/anonymeter",
       "maturity": "active",
-      "summary_ja": "合成データや匿名化データのプライバシーリスクを攻撃ベースで測る Python ツールです。"
+      "summary_ja": "合成データや匿名化データのプライバシーリスクを攻撃ベースで測る Python ツールです。",
+      "license": "BSD-3-Clause-Clear"
     },
     {
       "id": "datashield",
@@ -3823,7 +3825,7 @@
       ],
       "official_url": "https://galaxyproject.org/",
       "repo_url": "https://github.com/galaxyproject/galaxy",
-      "license": "AFL-3.0",
+      "license": "MIT",
       "maturity": "widely-used",
       "summary_ja": "ブラウザ上でバイオインフォマティクス解析を実行・共有できるワークフロー基盤です。"
     },
@@ -4109,7 +4111,7 @@
       ],
       "official_url": "https://deeptools.readthedocs.io/",
       "repo_url": "https://github.com/deeptools/deepTools",
-      "license": "GPL-3.0",
+      "license": "MIT",
       "maturity": "widely-used",
       "summary_ja": "ChIP-seq/ATAC-seq などのゲノムシグナルを集計・可視化するコマンドラインツール群です。"
     },
@@ -5017,7 +5019,7 @@
       ],
       "official_url": "https://flowkit.readthedocs.io/",
       "repo_url": "https://github.com/whitews/FlowKit",
-      "license": "MIT",
+      "license": "BSD-3-Clause",
       "maturity": "active",
       "summary_ja": "FCS 読み込み、補償、gating、フローサイトメトリー解析を Python で行います。"
     },
@@ -5139,7 +5141,7 @@
       ],
       "official_url": "https://gseapy.readthedocs.io/",
       "repo_url": "https://github.com/zqfang/GSEApy",
-      "license": "MIT",
+      "license": "BSD-3-Clause",
       "maturity": "widely-used",
       "summary_ja": "GSEA や Enrichr 連携などの遺伝子セットエンリッチメント解析を Python で行います。"
     },
@@ -5474,7 +5476,7 @@
       ],
       "official_url": "https://tidyms.readthedocs.io/",
       "repo_url": "https://github.com/griquelme/tidyms",
-      "license": "MIT",
+      "license": "BSD-3-Clause",
       "maturity": "active",
       "summary_ja": "LC-MS metabolomics の前処理、特徴抽出、注釈補助を Python で行います。"
     },
@@ -5532,7 +5534,7 @@
       ],
       "official_url": "https://github.com/Philipbear/msbuddy",
       "repo_url": "https://github.com/Philipbear/msbuddy",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "maturity": "active",
       "summary_ja": "高分解能 MS/MS データから分子式候補を推定する Python ツールです。"
     },
@@ -5963,7 +5965,7 @@
       ],
       "official_url": "https://www.nipreps.org/smriprep/",
       "repo_url": "https://github.com/nipreps/smriprep",
-      "license": "BSD-3-Clause",
+      "license": "Apache-2.0",
       "maturity": "active",
       "summary_ja": "構造 MRI の標準的前処理を BIDS 入力から再現可能に行う NiPreps ワークフローです。"
     },
@@ -6706,7 +6708,7 @@
       ],
       "official_url": "https://github.com/som-shahlab/femr",
       "repo_url": "https://github.com/som-shahlab/femr",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "maturity": "active",
       "summary_ja": "EHR イベント列の特徴量化と foundation model 系解析を支援する Python ライブラリです。"
     },
@@ -6999,7 +7001,7 @@
       ],
       "official_url": "https://bambinos.github.io/bambi/",
       "repo_url": "https://github.com/bambinos/bambi",
-      "license": "BSD-3-Clause",
+      "license": "MIT",
       "maturity": "active",
       "summary_ja": "R 風の式で PyMC ベースのベイズ回帰・階層モデルを構築する Python ライブラリです。"
     },
@@ -7904,7 +7906,7 @@
       ],
       "official_url": "https://pyrosm.readthedocs.io/",
       "repo_url": "https://github.com/pyrosm/pyrosm",
-      "license": "MIT",
+      "license": "BSD-3-Clause",
       "maturity": "active",
       "summary_ja": "OpenStreetMap の道路、POI、土地利用などを高速に読み込み、地域曝露特徴量を作成できます。"
     },
@@ -8469,7 +8471,7 @@
         "methylation-calling"
       ],
       "ecosystems": [
-        "Perl",
+        "Rust",
         "command-line"
       ],
       "scales": [
@@ -9412,7 +9414,8 @@
       "official_url": "https://benjjneb.github.io/decontam/",
       "repo_url": "https://github.com/benjjneb/decontam",
       "maturity": "widely-used",
-      "summary_ja": "16S やメタゲノムデータから汚染由来の特徴量を統計的に検出します。"
+      "summary_ja": "16S やメタゲノムデータから汚染由来の特徴量を統計的に検出します。",
+      "license": "Artistic-2.0"
     },
     {
       "id": "motus",
@@ -10663,8 +10666,9 @@
       "official_url": "https://openfl.readthedocs.io",
       "repo_url": "https://github.com/securefederatedai/openfederatedlearning",
       "license": "Apache-2.0",
-      "maturity": "active",
-      "summary_ja": "複数機関のデータを中央集約せずに協調学習するための federated learning フレームワークです。"
+      "maturity": "unmaintained",
+      "summary_ja": "複数機関のデータを中央集約せずに協調学習するための federated learning フレームワークです。",
+      "notes": "README に「no longer under active development」と明記され、後継の Flower への移行が案内されている（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "fate",
@@ -10899,7 +10903,7 @@
       ],
       "official_url": "https://bioconductor.org/packages/SingleCellExperiment/",
       "repo_url": "https://git.bioconductor.org/packages/SingleCellExperiment",
-      "license": "GPL-3",
+      "license": "GPL-2 | GPL-3",
       "maturity": "widely-used",
       "summary_ja": "single-cell データの発現行列、低次元表現、細胞メタデータを保持する Bioconductor の中核コンテナです。"
     },
@@ -14386,7 +14390,8 @@
       "official_url": "https://bioconductor.org/packages/sesame/",
       "repo_url": "https://git.bioconductor.org/packages/sesame",
       "maturity": "active",
-      "summary_ja": "複数世代の Infinium DNA methylation BeadChip を前処理、QC、可視化、推論する Bioconductor パッケージです。"
+      "summary_ja": "複数世代の Infinium DNA methylation BeadChip を前処理、QC、可視化、推論する Bioconductor パッケージです。",
+      "license": "MIT + file LICENSE"
     },
     {
       "id": "slingshot",
@@ -14450,7 +14455,8 @@
       "official_url": "https://bioconductor.org/packages/tradeSeq/",
       "repo_url": "https://git.bioconductor.org/packages/tradeSeq",
       "maturity": "active",
-      "summary_ja": "single-cell trajectory や pseudotime に沿った遺伝子発現変化を GAM で検定する Bioconductor パッケージです。"
+      "summary_ja": "single-cell trajectory や pseudotime に沿った遺伝子発現変化を GAM で検定する Bioconductor パッケージです。",
+      "license": "MIT + file LICENSE"
     },
     {
       "id": "cellbender",
@@ -14884,7 +14890,8 @@
       "official_url": "https://plastimatch.org/",
       "repo_url": "https://gitlab.com/plastimatch/plastimatch",
       "maturity": "established",
-      "summary_ja": "CT、MRI、PET などの volumetric medical image に registration、segmentation、変換、放射線治療向け解析を行うツールです。"
+      "summary_ja": "CT、MRI、PET などの volumetric medical image に registration、segmentation、変換、放射線治療向け解析を行うツールです。",
+      "license": "BSD-style"
     },
     {
       "id": "connectome-workbench",
@@ -18673,7 +18680,8 @@
       "official_url": "https://github.com/EBISPOT/DUO",
       "repo_url": "https://github.com/EBISPOT/DUO",
       "maturity": "established",
-      "summary_ja": "ヒトデータ共有時の同意条件や利用制約を機械可読に表すための Data Use Ontology です。"
+      "summary_ja": "ヒトデータ共有時の同意条件や利用制約を機械可読に表すための Data Use Ontology です。",
+      "license": "CC-BY-4.0"
     },
     {
       "id": "cohortgenerator",
@@ -20110,7 +20118,7 @@
         "sex-check"
       ],
       "ecosystems": [
-        "Rust",
+        "Nim",
         "command-line"
       ],
       "scales": [
@@ -21215,9 +21223,9 @@
         "behavioral",
         "population"
       ],
-      "official_url": "https://ipeagit.github.io/r5r/",
+      "official_url": "https://ipea.github.io/r5r/",
       "repo_url": "https://github.com/ipea/r5r",
-      "license": "MIT + file LICENSE",
+      "license": "GPL (>= 3) | MIT + file LICENSE",
       "maturity": "active",
       "summary_ja": "GTFS と OpenStreetMap を用いて R から multimodal travel time、routing、accessibility を計算する package です。"
     },
@@ -21253,7 +21261,8 @@
       "repo_url": "https://github.com/AequilibraE/aequilibrae",
       "maturity": "active",
       "summary_ja": "open data から交通 network model を構築し、traffic assignment や accessibility analysis を行う Python transport modeling package です。",
-      "license": "BSD-3-Clause"
+      "license": "LicenseRef-AequilibraE",
+      "notes": "LICENSE.TXT は参照条項付き MIT で、pyproject.toml は LicenseRef-AequilibraE を宣言（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "phes-odm-validation",
@@ -23902,7 +23911,8 @@
       "official_url": "https://ngreifer.github.io/cobalt/",
       "repo_url": "https://github.com/ngreifer/cobalt",
       "maturity": "active",
-      "summary_ja": "matching や weighting 後の共変量バランスを表・図で診断する R パッケージです。"
+      "summary_ja": "matching や weighting 後の共変量バランスを表・図で診断する R パッケージです。",
+      "license": "GPL-2 | GPL-3"
     },
     {
       "id": "mice-r",
@@ -24702,8 +24712,9 @@
       "official_url": "https://github.com/theislab/scCODA",
       "repo_url": "https://github.com/theislab/scCODA",
       "license": "BSD-3-Clause",
-      "maturity": "active",
-      "summary_ja": "single-cell の細胞型比率変化を Bayesian compositional model で解析する Python ライブラリです。"
+      "maturity": "unmaintained",
+      "summary_ja": "single-cell の細胞型比率変化を Bayesian compositional model で解析する Python ライブラリです。",
+      "notes": "リポジトリに「no longer maintained」と明記され、Jax 版は pertpy に移行（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "spagcn",
@@ -27139,8 +27150,9 @@
       "official_url": "https://ohdsi.github.io/CaseCrossover/",
       "repo_url": "https://github.com/OHDSI/CaseCrossover",
       "license": "Apache-2.0",
-      "maturity": "active",
-      "summary_ja": "OMOP CDM 上で case-crossover と case-time-control デザインの観察研究解析を行う OHDSI R パッケージです。"
+      "maturity": "unmaintained",
+      "summary_ja": "OMOP CDM 上で case-crossover と case-time-control デザインの観察研究解析を行う OHDSI R パッケージです。",
+      "notes": "README と Development status に「no longer being supported」と明記（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "ohdsi-cohortconstructor",
@@ -28851,7 +28863,7 @@
       ],
       "official_url": "https://bioconductor.org/packages/glmGamPoi/",
       "repo_url": "https://git.bioconductor.org/packages/glmGamPoi",
-      "license": "GPL-3",
+      "license": "MIT + file LICENSE",
       "maturity": "active",
       "summary_ja": "single-cell RNA-seq などの overdispersed count data に Gamma-Poisson GLM を高速に当てる Bioconductor パッケージです。"
     },
@@ -30640,7 +30652,7 @@
       "official_url": "https://omnipose.readthedocs.io/",
       "repo_url": "https://github.com/kevinjohncutler/omnipose",
       "summary_ja": "形状が多様な細胞や微生物の microscopy image segmentation を行う Python deep learning toolkit です。",
-      "license": "MIT",
+      "license": "Custom (noncommercial)",
       "maturity": "active"
     },
     {
@@ -34159,7 +34171,6 @@
         "reporting"
       ],
       "ecosystems": [
-        "Python",
         "BIDS",
         "NiPreps"
       ],
@@ -34171,7 +34182,8 @@
       "repo_url": "https://github.com/nipreps/molprep",
       "summary_ja": "PET / SPECT などの molecular imaging データを前処理する NiPreps 系 workflow です。",
       "license": "Apache-2.0",
-      "maturity": "established"
+      "maturity": "experimental",
+      "notes": "リポジトリは 2019 年のプレースホルダで、コードやリリースは存在しない（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "petprep",
@@ -36250,9 +36262,10 @@
       ],
       "official_url": "https://github.com/OHDSI/CohortCharacterization",
       "repo_url": "https://github.com/OHDSI/CohortCharacterization",
-      "summary_ja": "OMOP CDM 上で target / outcome cohort の特徴量と記述統計を作成する OHDSI 解析パッケージです。",
+      "summary_ja": "OMOP CDM 上で target / outcome cohort の特徴量と記述統計を作成する機能は HADES の Characterization パッケージが提供しており、このリポジトリ自体は LICENSE と README のみです。",
       "license": "Apache-2.0",
-      "maturity": "active"
+      "maturity": "experimental",
+      "notes": "このリポジトリは LICENSE と README のみで R コードはなく、同等機能は HADES の Characterization パッケージが提供（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "ga4gh-data-connect",
@@ -36959,7 +36972,7 @@
         "deployment"
       ],
       "ecosystems": [
-        "Python",
+        "C#",
         "MONAI",
         "Docker"
       ],
@@ -37137,7 +37150,8 @@
       "official_url": "https://github.com/epiverse-trace/serofoi",
       "repo_url": "https://github.com/epiverse-trace/serofoi",
       "summary_ja": "serological survey data から force of infection を推定する Epiverse-TRACE R パッケージです。",
-      "maturity": "active"
+      "maturity": "active",
+      "license": "MIT"
     },
     {
       "id": "sivirep",
@@ -37149,7 +37163,7 @@
         "epidemiology"
       ],
       "modalities": [
-        "respiratory-surveillance",
+        "surveillance-data",
         "case-data",
         "tabular"
       ],
@@ -37168,8 +37182,9 @@
       ],
       "official_url": "https://github.com/epiverse-trace/sivirep",
       "repo_url": "https://github.com/epiverse-trace/sivirep",
-      "summary_ja": "respiratory infection surveillance data の処理と reporting を支援する Epiverse-TRACE R パッケージです。",
-      "maturity": "active"
+      "summary_ja": "感染症サーベイランスデータ全般の処理と reporting を支援する Epiverse-TRACE R パッケージです。",
+      "maturity": "active",
+      "license": "MIT + file LICENSE"
     },
     {
       "id": "epiversedashboard",
@@ -37200,8 +37215,9 @@
       ],
       "official_url": "https://github.com/epiverse-trace/epiversedashboard",
       "repo_url": "https://github.com/epiverse-trace/epiversedashboard",
-      "summary_ja": "public-health / outbreak data の探索と可視化を行う Epiverse-TRACE 系 dashboard 実装です。",
-      "maturity": "active"
+      "summary_ja": "Epiverse-TRACE の組織活動を表示する dashboard（tidyversedashboard のフォーク）です。",
+      "maturity": "unmaintained",
+      "notes": "tidyversedashboard のフォークで、最終 push は 2022-10-10（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "geoquery",
@@ -37989,8 +38005,9 @@
       "official_url": "https://CRAN.R-project.org/package=epitools",
       "repo_url": "https://CRAN.R-project.org/package=epitools",
       "license": "GPL (>= 2)",
-      "maturity": "established",
-      "summary_ja": "二元表・多元表に基づく疫学指標、リスク比、オッズ比、信頼区間などを計算する R パッケージです。"
+      "maturity": "archived",
+      "summary_ja": "二元表・多元表に基づく疫学指標、リスク比、オッズ比、信頼区間などを計算する R パッケージです。",
+      "notes": "2026-11-30 に CRAN から削除され、アーカイブ版のみ残存（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "epi-r-package",
@@ -39011,8 +39028,7 @@
         "quality-control"
       ],
       "ecosystems": [
-        "GA4GH",
-        "Python"
+        "GA4GH"
       ],
       "scales": [
         "molecular",
@@ -39022,8 +39038,9 @@
       "official_url": "https://github.com/ga4gh/gks-validator",
       "repo_url": "https://github.com/ga4gh/gks-validator",
       "license": "MIT",
-      "maturity": "active",
-      "summary_ja": "GA4GH Genomic Knowledge Standards に沿った variation knowledge object を検証する Python validator です。"
+      "maturity": "experimental",
+      "summary_ja": "GA4GH Genomic Knowledge Standards に沿った variation knowledge object を検証する Python validator です。",
+      "notes": "リポジトリは LICENSE と空の README のみで実装はなく、最終 push は 2024-12（2026-12-01 原典照合で修正）。"
     },
     {
       "id": "ga4gh-cat-vrs-python",

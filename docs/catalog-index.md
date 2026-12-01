@@ -532,7 +532,7 @@
 - [EMOD](../catalog.md#emod)
 - [Epi](../catalog.md#epi-r-package)
 - [epiR](../catalog.md#epi-r)
-- [epitools](../catalog.md#epitools)
+- [epitools](../catalog.md#epitools) [archived]
 - [EValue](../catalog.md#evalue-r)
 - [Exomiser](../catalog.md#exomiser)
 - [ExploreASL](../catalog.md#exploreasl)
@@ -2350,7 +2350,7 @@
 - [epinowcast](../catalog.md#epinowcast)
 - [epiparameter](../catalog.md#epiparameter)
 - [epiR](../catalog.md#epi-r)
-- [epitools](../catalog.md#epitools)
+- [epitools](../catalog.md#epitools) [archived]
 - [epitrix](../catalog.md#epitrix)
 - [epiversedashboard](../catalog.md#epiversedashboard)
 - [epiworldR](../catalog.md#epiworldr)
@@ -4502,7 +4502,7 @@
 - [epinowcast](../catalog.md#epinowcast)
 - [epiparameter](../catalog.md#epiparameter)
 - [epiR](../catalog.md#epi-r)
-- [epitools](../catalog.md#epitools)
+- [epitools](../catalog.md#epitools) [archived]
 - [epitrix](../catalog.md#epitrix)
 - [epiversedashboard](../catalog.md#epiversedashboard)
 - [epiworldR](../catalog.md#epiworldr)
@@ -6206,7 +6206,7 @@
 - [epinowcast](../catalog.md#epinowcast)
 - [epiparameter](../catalog.md#epiparameter)
 - [epiR](../catalog.md#epi-r)
-- [epitools](../catalog.md#epitools)
+- [epitools](../catalog.md#epitools) [archived]
 - [epitrix](../catalog.md#epitrix)
 - [epiversedashboard](../catalog.md#epiversedashboard)
 - [epiworldR](../catalog.md#epiworldr)
@@ -6807,7 +6807,7 @@
 - [Epi](../catalog.md#epi-r-package)
 - [epidemics](../catalog.md#epidemics-r)
 - [epiR](../catalog.md#epi-r)
-- [epitools](../catalog.md#epitools)
+- [epitools](../catalog.md#epitools) [archived]
 - [eRm](../catalog.md#erm-r)
 - [EValue](../catalog.md#evalue-r)
 - [FACETS](../catalog.md#facets)
